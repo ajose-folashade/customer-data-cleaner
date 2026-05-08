@@ -1,0 +1,36 @@
+=======================================================
+       CUSTOMER DATA CLEANING REPORT
+=======================================================
+Run date:           08/05/2026 11:18
+Input file:         customers_raw.csv
+Output file:        customers_cleaned.csv
+-------------------------------------------------------
+SUMMARY
+-------------------------------------------------------
+Total records in:   15
+Duplicates removed: 2
+Records output:     13
+  - Flagged:        11  (need manual review)
+  - Clean:          2
+-------------------------------------------------------
+ISSUES FOUND
+-------------------------------------------------------
+  [1002] Name capitalisation fixed: 'sarah jones' → 'Sarah Jones'
+  [1003] Name capitalisation fixed: 'MICHAEL Brown' → 'Michael Brown'
+  [1003] MISSING field: 'phone' — row flagged for review
+  [1004] INVALID email: 'emily.davisATgmail.com' — row flagged for review
+  [1005] DUPLICATE of customer ID 1001 (James Wilson, james.wilson@email.com) — removed
+  [1006] MISSING field: 'email' — row flagged for review
+  [1006] MISSING field: 'membership_type' — row flagged for review
+  [1007] Name capitalisation fixed: 'laura moore' → 'Laura Moore'
+  [1008] INVALID date of birth: '45/13/1989' — row flagged for review
+  [1010] Name capitalisation fixed: 'JAMES WILSON' → 'James Wilson'
+  [1010] Membership type fixed: 'standard' → 'Standard'
+  [1010] DUPLICATE of customer ID 1001 (James Wilson, james.wilson@email.com) — removed
+  [1011] MISSING field: 'phone' — row flagged for review
+  [1012] INVALID date of birth: '29/02/1993' — row flagged for review
+  [1013] Name capitalisation fixed: 'jessica harris' → 'Jessica Harris'
+  [1013] MISSING field: 'email' — row flagged for review
+  [1014] INVALID phone number: '077009004444' — row flagged for review
+  [1015] MISSING field: 'membership_type' — row flagged for review
+=======================================================

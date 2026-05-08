@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,membership_type
+1001,James,Wilson,james.wilson@email.com,07700900123,15/03/1990,Standard
+1002,sarah,jones,sarah.jones@email.com,07700900456,22/07/1985,Premium
+1003,MICHAEL,Brown,michael.brown@email.com,,4/11/1992,Standard
+1004,Emily,Davis,emily.davisATgmail.com,07700900789,30/01/1988,Premium
+1005,James,Wilson,james.wilson@email.com,07700900123,15/03/1990,Standard
+1006,Robert,Taylor,,07700900321,9/6/1995,
+1007,laura,moore,laura.moore@email.com,07700900654,28/02/1991,Standard
+1008,David,Anderson,david.anderson@email.com,07700900987,45/13/1989,Premium
+1009,Sophie,Thomas,sophie.thomas@email.com,07700900111,17/09/1994,Standard
+1010,JAMES,WILSON,james.wilson@email.com,07700900123,15/03/1990,standard
+1011,Charlotte,Jackson,charlotte.jackson@email.com,,14/04/1987,Premium
+1012,Oliver,White,oliver.white@email.com,07700900222,29/02/1993,Standard
+1013,jessica,harris,,07700900333,8/12/1996,Standard
+1014,Harry,Martin,harry.martin@email.com,077009004444,3/8/1990,Premium
+1015,Grace,Thompson,grace.thompson@email.com,07700900555,21/11/1993,
